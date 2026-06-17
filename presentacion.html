@@ -86,7 +86,7 @@
                 <li class="nav-item"><a class="nav-link" href="#" data-slide="37">Transversal</a></li>
                 <li class="nav-item"><a class="nav-link" href="#" data-slide="49">Manipulando el DOM</a></li>
                 <li class="nav-item"><a class="nav-link" href="#" data-slide="61">Interacciones</a></li>
-                <li class="nav-item"><a class="nav-link" href="#" data-slide="68">Filtrando</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-slide="79">Filtrando</a></li>
             </ul>
         </div>
     </div>
@@ -106,7 +106,7 @@
         <a href="#" data-slide="37" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Transversal</a>
         <a href="#" data-slide="49" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Manipulando el DOM</a>
         <a href="#" data-slide="61" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Interacciones</a>
-        <a href="#" data-slide="68" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Filtrando</a>
+        <a href="#" data-slide="79" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Filtrando</a>
     </div>
     <div class="my-4">
         <img src="assets/img/portada.png" alt="Portada - Artean, bolsa de empleo de Cuatrovientos" class="img-fluid rounded shadow" style="max-height: 350px;">
@@ -1297,18 +1297,8 @@ duties.textContent = 'Función: Programador web';</span></div>
 
 <!-- ==================== SECCIÓN 6: TRANSVERSAL Y FILTRANDO ==================== -->
 
-<!-- Slide 82: Título sección -->
-<div class="slide" id="slide69">
-    <div class="card border-primary">
-        <div class="card-body text-center">
-            <h1 class="border-0">Transversal y filtrando</h1>
-            <p class="lead mb-0">Desarrollo de Interfaces Web</p>
-        </div>
-    </div>
-</div>
-
 <!-- Slide 83: Múltiples ofertas -->
-<div class="slide" id="slide70">
+<div class="slide" id="slide69">
     <h1>¿Qué pasa si hay múltiples ofertas?</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -1328,7 +1318,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 84: Problema con múltiples -->
-<div class="slide" id="slide71">
+<div class="slide" id="slide70">
     <h1>Problema: Todos los botones se eliminan</h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('button').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -1341,7 +1331,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 85: Introducción a this -->
-<div class="slide" id="slide72">
+<div class="slide" id="slide71">
     <h1>Introducción a <code>this</code></h1>
     <p>En caso de hacer click, el botón será <code>this</code>.</p>
     <div class="code-block"><span class="js-modern">this.remove();</span></div>
@@ -1349,7 +1339,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 86: Usando this -->
-<div class="slide" id="slide73">
+<div class="slide" id="slide72">
     <h1>Usando <code>this</code> — Solo eliminar el botón clickeado</h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('button').forEach(btn => {
   btn.addEventListener('click', function() {
@@ -1362,13 +1352,13 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 87: Resultado con this -->
-<div class="slide" id="slide74">
+<div class="slide" id="slide73">
     <h1>Resultado — Solo se elimina el botón clickeado</h1>
     <p>El botón que fue pulsado será eliminado, los demás permanecen.</p>
 </div>
 
 <!-- Slide 88: Transversal con this — after -->
-<div class="slide" id="slide75">
+<div class="slide" id="slide74">
     <h1>Transversal con <code>this</code> — <code>.after()</code></h1>
     <div class="code-block"><span class="js-modern">this.after(salary);
 this.remove();</span></div>
@@ -1376,7 +1366,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 89: after en contexto -->
-<div class="slide" id="slide76">
+<div class="slide" id="slide75">
     <h1><code>.after()</code> en contexto</h1>
     <div class="dom-tree"><span class="node">ul</span> <span class="attr">id="offers"</span>
 └─ <span class="node">li</span> <span class="attr">class="offer"</span>
@@ -1386,7 +1376,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 90: Problema de ubicación -->
-<div class="slide" id="slide77">
+<div class="slide" id="slide76">
     <h1>¿Qué pasa si se mueve el botón?</h1>
     <p>Si el <code>&lt;button&gt;</code> se mueve, el precio se mueve con él.</p>
     <p>¿Cómo mantener el precio como hijo del <code>&lt;li&gt;</code>?</p>
@@ -1394,14 +1384,14 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 91: closest -->
-<div class="slide" id="slide78">
+<div class="slide" id="slide77">
     <h1>Usando <code>.closest()</code></h1>
     <div class="code-block"><span class="js-modern">this.closest('.offer').appendChild(salary);</span></div>
     <div class="alert alert-warning"><strong>.closest()</strong> busca el ancestro más cercano que coincida con el selector.</div>
 </div>
 
 <!-- Slide 92: Capturador final -->
-<div class="slide" id="slide79">
+<div class="slide" id="slide78">
     <h1>Nuestro capturador final</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('button').forEach(btn => {
@@ -1416,7 +1406,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 93: Resultado final -->
-<div class="slide" id="slide80">
+<div class="slide" id="slide79">
     <h1>Resultado — El salario se añade correctamente</h1>
     <div class="dom-tree"><span class="node">ul</span> <span class="attr">id="offers"</span>
 └─ <span class="node">li</span> <span class="attr">class="offer"</span>
@@ -1425,7 +1415,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 94: Título sección -->
-<div class="slide" id="slide81">
+<div class="slide" id="slide80">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Transversal y filtrando</h1>
@@ -1435,13 +1425,13 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 95: Ofertas con salarios diferentes -->
-<div class="slide" id="slide82">
+<div class="slide" id="slide81">
     <h1>¿Cómo permitir salarios diferentes?</h1>
     <p>Vamos a usar atributos <code>data-</code> para guardar el salario de cada oferta.</p>
 </div>
 
 <!-- Slide 96: Atributos data -->
-<div class="slide" id="slide83">
+<div class="slide" id="slide82">
     <h1>Atributos <code>data-</code></h1>
     <div class="code-block"><span class="tag">&lt;li</span> <span class="attr-name">class=</span><span class="attr-value">"offer ondemand"</span> <span class="attr-name">data-salary=</span><span class="attr-value">"399.99"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;h3&gt;</span>Escuela Internacional...<span class="tag">&lt;/h3&gt;</span>
@@ -1456,7 +1446,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 97: Leyendo data-salary -->
-<div class="slide" id="slide84">
+<div class="slide" id="slide83">
     <h1>Leyendo desde <code>data-</code></h1>
     <div class="code-block"><span class="js-modern">const amount = this.closest('.offer').dataset.salary;
 const price = document.createElement('p');
@@ -1464,7 +1454,7 @@ price.textContent = `Salario: ${amount}€`;</span></div>
 </div>
 
 <!-- Slide 98: Cada oferta con su salario -->
-<div class="slide" id="slide85">
+<div class="slide" id="slide84">
     <h1>Cada oferta con su propio salario</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('button').forEach(btn => {
@@ -1480,7 +1470,7 @@ price.textContent = `Salario: ${amount}€`;</span></div>
 </div>
 
 <!-- Slide 99: Reutilizando objetos -->
-<div class="slide" id="slide86">
+<div class="slide" id="slide85">
     <h1>Reutilizando objetos</h1>
     <div class="code-block"><span class="js-modern">const offer = this.closest('.offer');
 const amount = offer.dataset.salary;
@@ -1488,7 +1478,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 100: Código optimizado -->
-<div class="slide" id="slide87">
+<div class="slide" id="slide86">
     <h1>Código optimizado — Reutilizando</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('button').forEach(btn => {
@@ -1506,7 +1496,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 101: Resultado -->
-<div class="slide" id="slide88">
+<div class="slide" id="slide87">
     <h1>Resultado — Cada oferta tiene su propio salario</h1>
     <div class="dom-tree"><span class="node">ul</span> <span class="attr">id="offers"</span>
 ├─ <span class="node">li</span> <span class="attr">class="offer"</span> <span class="attr">data-salary="399.99"</span>
@@ -1518,7 +1508,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 102: Delegación de eventos -->
-<div class="slide" id="slide89">
+<div class="slide" id="slide88">
     <h1>Delegación de eventos</h1>
     <p>Si añadimos botones en cualquier lugar, sus eventos click serán gestionados.</p>
     <div class="code-block"><span class="js-modern">document.querySelector('.offer')
@@ -1530,13 +1520,13 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 103: Filtros -->
-<div class="slide" id="slide90">
+<div class="slide" id="slide89">
     <h1>Implementando filtros</h1>
     <p>A continuación implementaremos filtros para resaltar ofertas.</p>
 </div>
 
 <!-- Slide 104: HTML de filtros -->
-<div class="slide" id="slide91">
+<div class="slide" id="slide90">
     <h1>Filtrando HTML</h1>
     <div class="code-block"><span class="tag">&lt;div</span> <span class="attr-name">id=</span><span class="attr-value">"filters"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;button</span> <span class="attr-name">class=</span><span class="attr-value">"ondemand-filter"</span><span class="tag">&gt;</span>En demanda ahora<span class="tag">&lt;/button&gt;</span>
@@ -1546,7 +1536,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 105: Filtrando ofertas -->
-<div class="slide" id="slide92">
+<div class="slide" id="slide91">
     <h1>Filtrando ofertas ondemand</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('#filters').addEventListener('click', (e) => {
   if (e.target.classList.contains('ondemand-filter')) {
@@ -1557,14 +1547,14 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 106: filter vs querySelectorAll -->
-<div class="slide" id="slide93">
+<div class="slide" id="slide92">
     <h1><code>.filter()</code> vs <code>.querySelectorAll()</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('.offer.ondemand');</span></div>
     <div class="alert alert-warning"><strong>En CSS:</strong> <code>.offer.ondemand</code> selecciona elementos con ambas clases.</div>
 </div>
 
 <!-- Slide 107: addClass y removeClass -->
-<div class="slide" id="slide94">
+<div class="slide" id="slide93">
     <h1><code>.addClass()</code> y <code>.removeClass()</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('.offer.ondemand')
   .forEach(el => el.classList.add('highlighted'));
@@ -1573,7 +1563,7 @@ document.querySelectorAll('.offer.ondemand')
 </div>
 
 <!-- Slide 108: Filtro expiring -->
-<div class="slide" id="slide95">
+<div class="slide" id="slide94">
     <h1>Filtro para expiring</h1>
     <div class="code-block"><span class="js-modern">// Filtro ondemand
 document.querySelector('#filters').addEventListener('click', (e) => {
@@ -1591,13 +1581,13 @@ if (e.target.classList.contains('expiring-filter')) {
 </div>
 
 <!-- Slide 109: Problema de resaltado -->
-<div class="slide" id="slide96">
+<div class="slide" id="slide95">
     <h1>¿Cómo no resaltar todas las ofertas?</h1>
     <p>Necesitamos eliminar la clase <code>highlighted</code> antes de volver a asignarla.</p>
 </div>
 
 <!-- Slide 110: Solución: removeClass primero -->
-<div class="slide" id="slide97">
+<div class="slide" id="slide96">
     <h1>Solución: Eliminar antes de reasignar</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('#filters').addEventListener('click', (e) => {
   if (e.target.classList.contains('ondemand-filter')) {
@@ -1612,7 +1602,7 @@ if (e.target.classList.contains('expiring-filter')) {
 </div>
 
 <!-- Slide 111: Resultado final -->
-<div class="slide" id="slide98">
+<div class="slide" id="slide97">
     <h1>Resultado — Solo se resalta la oferta seleccionada</h1>
     <p>Al hacer click en un filtro, se elimina el resaltado anterior y se aplica solo a las ofertas que cumplen la condición.</p>
     <div class="alert alert-primary">
