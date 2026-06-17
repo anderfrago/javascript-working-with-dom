@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UT03: JavaScript Moderno - Presentación</title>
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <style>
         :root {
             --bs-primary: #0f4082;
@@ -76,11 +77,11 @@
         <ul class="navbar-nav">
             <li class="nav-item"><a class="nav-link" href="#" data-slide="0">&#127968; Inicio</a></li>
             <li class="nav-item"><a class="nav-link" href="#" data-slide="2">Introducción</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-slide="25">Usando JavaScript</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-slide="41">Transversal</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-slide="54">Manipulando el DOM</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-slide="65">Interacciones</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-slide="72">Filtrando</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-slide="21">Usando JavaScript</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-slide="37">Transversal</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-slide="49">Manipulando el DOM</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-slide="61">Interacciones</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-slide="68">Filtrando</a></li>
         </ul>
     </div>
 </nav>
@@ -94,11 +95,11 @@
     <p>2º DAM y ASIR</p>
     <div style="margin-top: 30px;">
         <a href="#" data-slide="2" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Introducción</a>
-        <a href="#" data-slide="25" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Usando JavaScript</a>
-        <a href="#" data-slide="41" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Transversal</a>
-        <a href="#" data-slide="54" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Manipulando el DOM</a>
-        <a href="#" data-slide="65" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Interacciones</a>
-        <a href="#" data-slide="72" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Filtrando</a>
+        <a href="#" data-slide="21" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Usando JavaScript</a>
+        <a href="#" data-slide="37" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Transversal</a>
+        <a href="#" data-slide="49" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Manipulando el DOM</a>
+        <a href="#" data-slide="61" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Interacciones</a>
+        <a href="#" data-slide="68" class="badge bg-primary rounded-pill fs-6 text-decoration-none me-1 mb-1">Filtrando</a>
     </div>
 </div>
 
@@ -130,36 +131,40 @@
     <h1>Con JavaScript es fácil…</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
-            <div class="card">
-                <div class="card-body">
-                    <h3><strong>Buscar:</strong></h3>
-                    <p>elementos en un documento HTML</p>
+            <div class="card border-primary h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-search text-primary" style="font-size: 3rem;"></i>
+                    <h3 class="mt-3"><strong>Buscar:</strong></h3>
+                    <p class="mb-0">elementos en un documento HTML</p>
                 </div>
             </div>
         </div>
         <div class="col-md-6 mb-3">
-            <div class="card">
-                <div class="card-body">
-                    <h3><strong>Cambiar:</strong></h3>
-                    <p>contenido HTML</p>
+            <div class="card border-primary h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-pencil-square text-primary" style="font-size: 3rem;"></i>
+                    <h3 class="mt-3"><strong>Cambiar:</strong></h3>
+                    <p class="mb-0">contenido HTML</p>
                 </div>
             </div>
         </div>
     </div>
     <div class="row">
         <div class="col-md-6 mb-3">
-            <div class="card">
-                <div class="card-body">
-                    <h3><strong>Escuchar:</strong></h3>
-                    <p>las acciones de usuario y actuar en consecuencia.</p>
+            <div class="card border-primary h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-ear text-primary" style="font-size: 3rem;"></i>
+                    <h3 class="mt-3"><strong>Escuchar:</strong></h3>
+                    <p class="mb-0">las acciones de usuario y actuar en consecuencia.</p>
                 </div>
             </div>
         </div>
         <div class="col-md-6 mb-3">
-            <div class="card">
-                <div class="card-body">
-                    <h3><strong>Animar:</strong></h3>
-                    <p>contenido dentro de la página</p>
+            <div class="card border-primary h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-magic text-primary" style="font-size: 3rem;"></i>
+                    <h3 class="mt-3"><strong>Animar:</strong></h3>
+                    <p class="mb-0">contenido dentro de la página</p>
                 </div>
             </div>
         </div>
@@ -272,63 +277,22 @@
     </div>
 </div>
 
-<!-- Slide 9: Nodos y relaciones -->
+<!-- Slide 9: Nodos y relaciones + JavaScript en el DOM -->
 <div class="slide" id="slide9">
     <h1>Nodos y Relaciones en el DOM</h1>
     <p>Dentro del DOM, los elementos HTML se convierten en "nodos" que tienen relaciones entre sí.</p>
-    <div class="dom-tree"><span class="node">DOCUMENTO</span>
-├─ <span class="node">html</span>
-│   ├─ <span class="node">head</span>
-│   │   └─ <span class="node">title</span> → <span class="text">"Artean"</span>
-│   └─ <span class="node">body</span>
-│       ├─ <span class="node">h1</span> → <span class="text">"Bolsa de empleo..."</span>
-│       └─ <span class="node">p</span> → <span class="text">"Queremos dar la..."</span></div>
-    <p><strong>Tipos de nodos:</strong> elemento, texto</p>
-</div>
-
-<!-- Slide 10: JavaScript en el DOM -->
-<div class="slide" id="slide10">
-    <h1>JavaScript en el DOM</h1>
-    <p>JavaScript ofrece a los desarrolladores un <strong>lenguaje para interactuar con el DOM</strong>.</p>
     <div class="dom-tree"><span class="node">DOCUMENTO</span>
 ├─ <span class="node">html</span>
 │   ├─ <span class="node">head</span> → <span class="node">title</span> → <span class="text">"Artean"</span>
 │   └─ <span class="node">body</span>
 │       ├─ <span class="node">h1</span> → <span class="text">"Bolsa de empleo..."</span>
 │       └─ <span class="node">p</span> → <span class="text">"Queremos dar la..."</span></div>
+    <p><strong>Tipos de nodos:</strong> elemento, texto</p>
     <div class="alert alert-primary"><strong>JavaScript</strong> se ejecuta en el navegador y puede leer/escribir el DOM directamente.</div>
 </div>
 
-<!-- Slide 11: Flujo Navegador-DOM -->
-<div class="slide" id="slide11">
-    <h1>¿Cómo encontramos elementos haciendo uso del DOM?</h1>
-    <div class="row">
-        <div class="col-md-6 mb-3">
-            <div class="card">
-                <div class="card-body">
-                    <h3>Flujo</h3>
-                    <ul>
-                        <li>Navegador Web pide HTML al Servidor</li>
-                        <li>Servidor envía el HTML</li>
-                        <li>Navegador carga el HTML en el DOM</li>
-                        <li>JavaScript interactúa con el DOM</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-6 mb-3">
-            <div class="card">
-                <div class="card-body">
-                    <h3>JavaScript es nativo</h3>
-                    <p>No necesita librerías externas. El navegador ya trae todo lo necesario.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Slide 12: El problema y solución de compatibilidad -->
-<div class="slide" id="slide12">
+<!-- Slide 10: El problema y solución de compatibilidad -->
+<div class="slide" id="slide10">
     <h1>Pero, ¿hay un problema?</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -352,19 +316,99 @@
                     </div>
                 </div>
             </div>
+            <!-- Tumba de jQuery -->
+            <div class="text-center mt-3">
+                <svg viewBox="0 0 140 160" xmlns="http://www.w3.org/2000/svg" style="width:140px; height:auto;">
+                    <!-- Suelo -->
+                    <ellipse cx="70" cy="150" rx="65" ry="10" fill="#5a5a5a"/>
+                    <!-- Tumba -->
+                    <rect x="25" y="40" width="90" height="100" rx="4" fill="#808080"/>
+                    <rect x="30" y="45" width="80" height="90" rx="3" fill="#9a9a9a"/>
+                    <!-- Parte superior redondeada -->
+                    <path d="M25,40 Q25,10 70,10 Q115,10 115,40" fill="#808080"/>
+                    <path d="M30,45 Q30,18 70,18 Q110,18 110,45" fill="#9a9a9a"/>
+                    <!-- Línea decorativa -->
+                    <rect x="35" y="30" width="70" height="3" rx="1" fill="#6a6a6a"/>
+                    <!-- Texto jQuery (estilo logo) -->
+                    <text x="70" y="75" text-anchor="middle" fill="#0769ad" font-family="Segoe UI, sans-serif" font-size="20" font-weight="bold" font-style="italic">jQuery</text>
+                    <!-- Línea bajo jQuery -->
+                    <rect x="35" y="85" width="70" height="2" rx="1" fill="#6a6a6a"/>
+                    <!-- RIP -->
+                    <text x="70" y="115" text-anchor="middle" fill="white" font-family="Segoe UI, sans-serif" font-size="24" font-weight="bold">RIP</text>
+                    <!-- Flores -->
+                    <circle cx="30" cy="145" r="6" fill="#e74c3c"/>
+                    <circle cx="110" cy="145" r="6" fill="#e74c3c"/>
+                    <circle cx="30" cy="145" r="3" fill="#f1c40f"/>
+                    <circle cx="110" cy="145" r="3" fill="#f1c40f"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 11: Flujo Navegador-DOM -->
+<div class="slide" id="slide11">
+    <h1>¿Cómo encontramos elementos haciendo uso del DOM?</h1>
+    <div class="row align-items-center">
+        <div class="col-md-8 mb-3">
+            <div class="card border-primary">
+                <div class="card-body">
+                    <h3 class="text-primary">Flujo de comunicación</h3>
+                    <ol class="mb-0">
+                        <li>Navegador pide HTML al Servidor</li>
+                        <li>Servidor envía el HTML</li>
+                        <li>Navegador carga el HTML en el DOM</li>
+                        <li>JavaScript interactúa con el DOM</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card border-primary">
+                <div class="card-body">
+                    <h3 class="text-primary">JavaScript es nativo</h3>
+                    <p>No necesita librerías externas. El navegador ya trae todo lo necesario.</p>
+                </div>
+            </div>
+            <!-- Tumba de jQuery -->
+            <div class="text-center mt-3">
+                <svg viewBox="0 0 140 160" xmlns="http://www.w3.org/2000/svg" style="width:140px; height:auto;">
+                    <!-- Suelo -->
+                    <ellipse cx="70" cy="150" rx="65" ry="10" fill="#5a5a5a"/>
+                    <!-- Tumba -->
+                    <rect x="25" y="40" width="90" height="100" rx="4" fill="#808080"/>
+                    <rect x="30" y="45" width="80" height="90" rx="3" fill="#9a9a9a"/>
+                    <!-- Parte superior redondeada -->
+                    <path d="M25,40 Q25,10 70,10 Q115,10 115,40" fill="#808080"/>
+                    <path d="M30,45 Q30,18 70,18 Q110,18 110,45" fill="#9a9a9a"/>
+                    <!-- Línea decorativa -->
+                    <rect x="35" y="30" width="70" height="3" rx="1" fill="#6a6a6a"/>
+                    <!-- Texto jQuery (estilo logo) -->
+                    <text x="70" y="75" text-anchor="middle" fill="#0769ad" font-family="Segoe UI, sans-serif" font-size="20" font-weight="bold" font-style="italic">jQuery</text>
+                    <!-- Línea bajo jQuery -->
+                    <rect x="35" y="85" width="70" height="2" rx="1" fill="#6a6a6a"/>
+                    <!-- RIP -->
+                    <text x="70" y="115" text-anchor="middle" fill="white" font-family="Segoe UI, sans-serif" font-size="24" font-weight="bold">RIP</text>
+                    <!-- Flores -->
+                    <circle cx="30" cy="145" r="6" fill="#e74c3c"/>
+                    <circle cx="110" cy="145" r="6" fill="#e74c3c"/>
+                    <circle cx="30" cy="145" r="3" fill="#f1c40f"/>
+                    <circle cx="110" cy="145" r="3" fill="#f1c40f"/>
+                </svg>
+            </div>
         </div>
     </div>
 </div>
 
 <!-- Slide 14: Uso básico -->
-<div class="slide" id="slide14">
+<div class="slide" id="slide12">
     <h1>Uso básico de JavaScript</h1>
     <div class="code-block"><span class="js-modern">document.querySelector("h1")    // primer elemento
 document.querySelectorAll("h1") // todos los elementos</span></div>
 </div>
 
 <!-- Slide 15: Accediendo al DOM -->
-<div class="slide" id="slide15">
+<div class="slide" id="slide13">
     <h1>Cómo accede JavaScript al DOM</h1>
     <div class="code-block"><span class="js-modern">// El DOM ya está disponible
 document // objeto global</span></div>
@@ -372,7 +416,7 @@ document // objeto global</span></div>
 </div>
 
 <!-- Slide 16: Selectores CSS -->
-<div class="slide" id="slide16">
+<div class="slide" id="slide14">
     <h1>Selectores CSS</h1>
     <p>Hacemos uso de los selectores CSS para encontrar elementos:</p>
     <div class="code-block">h1 { font-size: 3em; }
@@ -382,7 +426,7 @@ document.querySelectorAll("p") // todos los elementos</span></div>
 </div>
 
 <!-- Slide 17: Selectores JavaScript -->
-<div class="slide" id="slide17">
+<div class="slide" id="slide15">
     <h1>Selectores en JavaScript Moderno</h1>
     <div class="code-block"><span class="js-modern">document.querySelector("h1");   // primer elemento
 document.querySelectorAll("p"); // todos los elementos</span></div>
@@ -390,7 +434,7 @@ document.querySelectorAll("p"); // todos los elementos</span></div>
 </div>
 
 <!-- Slide 18: Buscar y Cambiar -->
-<div class="slide" id="slide18">
+<div class="slide" id="slide16">
     <h1>Si queremos cambiar el contenido…</h1>
     <p>Primero <strong>buscamos</strong>, luego <strong>cambiamos</strong>.</p>
     <div class="row">
@@ -416,7 +460,7 @@ h1.textContent = 'Nuevo texto';</span></div>
 </div>
 
 <!-- Slide 19: DOM tree - select by name -->
-<div class="slide" id="slide19">
+<div class="slide" id="slide17">
     <h1>Seleccionando elemento HTML por nombre</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -442,7 +486,7 @@ h1.textContent = 'Nuevo texto';</span></div>
 </div>
 
 <!-- Slide 20: Seleccionando h1 -->
-<div class="slide" id="slide20">
+<div class="slide" id="slide18">
     <h1>Seleccionando el elemento <code>h1</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelector('h1');</span></div>
     <div class="dom-tree"><span class="node">body</span>
@@ -451,66 +495,46 @@ h1.textContent = 'Nuevo texto';</span></div>
 </div>
 
 <!-- Slide 21: text() method -->
-<div class="slide" id="slide21">
+<div class="slide" id="slide19">
     <h1>Obteniendo el texto</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('h1').textContent;
 // → "Bolsa de empleo de Cuatrovientos"</span></div>
     <div class="alert alert-warning"><strong>textContent</strong> es una propiedad nativa del DOM.</div>
 </div>
 
-<!-- Slide 22: Modificando texto -->
-<div class="slide" id="slide22">
-    <h1>Modificando el texto de un elemento</h1>
-    <div class="code-block"><span class="js-modern">document.querySelector('h1').textContent = 'Primer empleo';</span></div>
-    <div class="dom-tree"><span class="node">body</span>
-├─ <span class="node">h1</span> → <span class="text" style="color:#28a745;">"Primer empleo"</span>  ← modificado
-└─ <span class="node">p</span> → <span class="text">"Queremos dar la..."</span></div>
-</div>
-
-<!-- Slide 23: DOM ready -->
-<div class="slide" id="slide23">
-    <h1>El DOM debe estar cargado</h1>
+<!-- Slide 22: Modificando texto + DOMContentLoaded -->
+<div class="slide" id="slide20">
+    <h1>Modificando texto y esperando al DOM</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
-            <p>Puede ser que JavaScript se ejecute antes de que se cargue el DOM.</p>
-            <div class="code-block"><span class="js-modern">// Esperar a que el DOM esté listo
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelector('h1').textContent = 'Primer empleo';
-});</span></div>
+            <div class="card h-100">
+                <div class="card-body">
+                    <h3>Modificando el texto</h3>
+                    <div class="code-block"><span class="js-modern">document.querySelector('h1').textContent = 'Primer empleo';</span></div>
+                    <div class="dom-tree"><span class="node">body</span>
+├─ <span class="node">h1</span> → <span class="text" style="color:#28a745;">"Primer empleo"</span>  ← modificado
+└─ <span class="node">p</span> → <span class="text">"Queremos dar la..."</span></div>
+                </div>
+            </div>
         </div>
     </div>
-    </div>
 </div>
 
-<!-- Slide 24: Evento DOMContentLoaded -->
-<div class="slide" id="slide24">
-    <h1>El evento "DOMContentLoaded"</h1>
-    <p>El navegador dispara este evento cuando el DOM está completamente cargado.</p>
-    <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
-  // El DOM está listo
-});</span></div>
-</div>
-
-<!-- Slide 25: Escuchando DOM ready -->
-<div class="slide" id="slide25">
-    <h1>Escuchando el "DOMContentLoaded"</h1>
+<!-- Slide 23: Código completo con DOMContentLoaded -->
+<div class="slide" id="slide21">
+    <h1>El DOM debe estar cargado</h1>
+    <p>Puede ser que JavaScript se ejecute antes de que se cargue el DOM.</p>
+    <div class="alert alert-warning"><strong>DOMContentLoaded</strong> se dispara cuando el DOM está completamente cargado.</div>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelector('h1').textContent = 'Primer empleo';
 });</span></div>
-</div>
-
-<!-- Slide 26: Código completo -->
-<div class="slide" id="slide26">
-    <h1>Nuestro código completado</h1>
-    <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
-  document.querySelector('h1').textContent = 'Primer empleo';
-});</span></div>
+    <div class="alert alert-warning mt-3"><strong>Recuerda:</strong> Siempre usa este evento para manipular el DOM.</div>
 </div>
 
 <!-- ==================== SECCIÓN 2: USANDO JAVASCRIPT ==================== -->
 
-<!-- Slide 27: Título sección -->
-<div class="slide" id="slide27">
+<!-- Slide 24: Título sección -->
+<div class="slide" id="slide22">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Usando JavaScript Moderno</h1>
@@ -521,7 +545,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 28: Comenzando -->
-<div class="slide" id="slide28">
+<div class="slide" id="slide23">
     <h1>Comenzando</h1>
     <ul>
         <li><strong>1.</strong> No necesitas descargar nada — JavaScript ya viene en el navegador</li>
@@ -536,7 +560,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 29: Múltiples elementos -->
-<div class="slide" id="slide29">
+<div class="slide" id="slide24">
     <h1>Cambiando múltiples elementos a la vez</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -567,7 +591,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 30: DOM del documento -->
-<div class="slide" id="slide30">
+<div class="slide" id="slide25">
     <h1>Cargando HTML en el DOM</h1>
     <div class="dom-tree"><span class="node">body</span>
 ├─ <span class="node">h1</span> → <span class="text">"Artean"</span>
@@ -580,7 +604,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 31: Seleccionando li -->
-<div class="slide" id="slide31">
+<div class="slide" id="slide26">
     <h1>Seleccionando todos los <code>&lt;li&gt;</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('li');</span></div>
     <div class="dom-tree"><span class="node">body</span>
@@ -594,7 +618,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 32: Modificando nodos de texto -->
-<div class="slide" id="slide32">
+<div class="slide" id="slide27">
     <h1>Modificando cada nodo de texto</h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('li').forEach(li => {
   li.textContent = 'DAW';
@@ -606,7 +630,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 33: Selectores por ID y clase -->
-<div class="slide" id="slide33">
+<div class="slide" id="slide28">
     <h1>Selectores por ID y clase</h1>
     <table class="table table-bordered table-striped">
         <tr><th>CSS</th><th><span class="js-modern">JavaScript Moderno</span></th></tr>
@@ -617,7 +641,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 34: Buscando por ID -->
-<div class="slide" id="slide34">
+<div class="slide" id="slide29">
     <h1>Buscando por ID</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -647,7 +671,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 36: Buscando por clase -->
-<div class="slide" id="slide36">
+<div class="slide" id="slide30">
     <h1>Buscando por clase</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -677,7 +701,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 38: Título sección - Buscando en el DOM -->
-<div class="slide" id="slide38">
+<div class="slide" id="slide31">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Buscando en el DOM</h1>
@@ -687,7 +711,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 39: Selector descendiente -->
-<div class="slide" id="slide39">
+<div class="slide" id="slide32">
     <h1>Selector descendiente</h1>
     <p>¿Cómo encontrar los <code>&lt;li&gt;</code> dentro de la <code>&lt;ul&gt;</code> con ID "categories"?</p>
     <div class="code-block"><span class="js-modern">document.querySelectorAll("#categories li");</span></div>
@@ -695,7 +719,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 40: Selector descendiente en DOM -->
-<div class="slide" id="slide40">
+<div class="slide" id="slide33">
     <h1>Selector descendiente en el DOM</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -724,7 +748,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 41: Selector descendiente con sub-lista -->
-<div class="slide" id="slide41">
+<div class="slide" id="slide34">
     <h1>Selector descendiente — Sub-listas</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -752,7 +776,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 43: Selector hijo -->
-<div class="slide" id="slide43">
+<div class="slide" id="slide35">
     <h1>Selector hijo (directo)</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -781,7 +805,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 45: Selector múltiple -->
-<div class="slide" id="slide45">
+<div class="slide" id="slide36">
     <h1>Selector múltiple</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -810,7 +834,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <!-- Slide 47: Pseudo-clases -->
-<div class="slide" id="slide47">
+<div class="slide" id="slide37">
     <h1>Pseudo-clases estilo CSS</h1>
     <div class="code-block"><span class="js-modern">document.querySelector("#categories li:first-child");
 document.querySelector("#categories li:last-child");</span></div>
@@ -820,7 +844,7 @@ document.querySelector("#categories li:last-child");</span></div>
 <!-- ==================== SECCIÓN 3: TRANSVERSAL ==================== -->
 
 <!-- Slide 49: Título sección -->
-<div class="slide" id="slide49">
+<div class="slide" id="slide38">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Transversal</h1>
@@ -830,14 +854,14 @@ document.querySelector("#categories li:last-child");</span></div>
 </div>
 
 <!-- Slide 50: Caminando por el DOM -->
-<div class="slide" id="slide50">
+<div class="slide" id="slide39">
     <h1>Caminando por el DOM</h1>
     <p>¿Podemos encontrar todos los <code>&lt;li&gt;</code> que la lista "categories" contiene sin usando un selector descendente?</p>
     <div class="code-block"><span class="js-modern">document.querySelector("#categories").querySelectorAll("li");</span></div>
 </div>
 
 <!-- Slide 51: find vs querySelectorAll -->
-<div class="slide" id="slide51">
+<div class="slide" id="slide40">
     <h1>Transversal vs Selectores</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -850,7 +874,7 @@ document.querySelector("#categories").querySelectorAll("li");</span></div>
 </div>
 
 <!-- Slide 52: first y last -->
-<div class="slide" id="slide52">
+<div class="slide" id="slide41">
     <h1>Obteniendo el primer y último elemento</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -878,7 +902,7 @@ lis[lis.length - 1]; // último elemento</span></div>
 </div>
 
 <!-- Slide 54: Navegación entre hermanos -->
-<div class="slide" id="slide54">
+<div class="slide" id="slide42">
     <h1>Navegando entre hermanos</h1>
     <p>¿Cómo encontrar el elemento del medio si no hay filtro <code>:first</code> o <code>:last</code>?</p>
     <div class="code-block"><span class="js-modern">const primero = document.querySelector("li");
@@ -887,13 +911,13 @@ primero.nextElementSibling.previousElementSibling; // anterior</span></div>
 </div>
 
 <!-- Slide 55: next -->
-<div class="slide" id="slide55">
+<div class="slide" id="slide43">
     <h1>Siguiente hermano — <code>.nextElementSibling</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelector("li").nextElementSibling;</span></div>
 </div>
 
 <!-- Slide 56: next y prev -->
-<div class="slide" id="slide56">
+<div class="slide" id="slide44">
     <h1>Siguiente y Anterior hermano</h1>
     <div class="code-block"><span class="js-modern">const li = document.querySelector("li");
 li.nextElementSibling;                    // siguiente
@@ -901,7 +925,7 @@ li.nextElementSibling.previousElementSibling; // vuelve</span></div>
 </div>
 
 <!-- Slide 57: Navegación completa -->
-<div class="slide" id="slide57">
+<div class="slide" id="slide45">
     <h1>Navegación completa entre hermanos</h1>
     <div class="code-block"><span class="js-modern">.nextElementSibling
 .previousElementSibling
@@ -909,14 +933,14 @@ li.nextElementSibling.previousElementSibling; // vuelve</span></div>
 </div>
 
 <!-- Slide 58: Transversal hacia arriba -->
-<div class="slide" id="slide58">
+<div class="slide" id="slide46">
     <h1>Transversal hacia arriba — <code>.parentElement</code></h1>
     <p>Si empezamos seleccionando un elemento hijo, ¿podemos saber qué elemento es su padre?</p>
     <div class="code-block"><span class="js-modern">document.querySelector("li").parentElement;</span></div>
 </div>
 
 <!-- Slide 59: parent -->
-<div class="slide" id="slide59">
+<div class="slide" id="slide47">
     <h1>Obteniendo el padre</h1>
     <div class="row">
         <div class="col-md-4 mb-3">
@@ -945,7 +969,7 @@ li.nextElementSibling.previousElementSibling; // vuelve</span></div>
 </div>
 
 <!-- Slide 61: Transversal hacia abajo -->
-<div class="slide" id="slide61">
+<div class="slide" id="slide48">
     <h1>Transversal hacia abajo — <code>.children</code></h1>
     <p>Con un padre que tiene muchos hijos con sus propios hijos, ¿cómo encontrar solo la primera generación?</p>
     <div class="code-block"><span class="js-modern">document.querySelector("#categories").children;
@@ -953,7 +977,7 @@ li.nextElementSibling.previousElementSibling; // vuelve</span></div>
 </div>
 
 <!-- Slide 62: children vs querySelectorAll -->
-<div class="slide" id="slide62">
+<div class="slide" id="slide49">
     <h1><code>.children</code> vs <code>.querySelectorAll</code></h1>
     <div class="code-block"><span class="js-modern">// .children — solo hijos directos
 document.getElementById("categories").children;
@@ -966,7 +990,7 @@ document.querySelectorAll("#categories li");</span></div>
 <!-- ==================== SECCIÓN 4: MANIPULANDO EL DOM ==================== -->
 
 <!-- Slide 63: Título sección -->
-<div class="slide" id="slide63">
+<div class="slide" id="slide50">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Manipulando el DOM</h1>
@@ -976,7 +1000,7 @@ document.querySelectorAll("#categories li");</span></div>
 </div>
 
 <!-- Slide 64: Oferta de empleo -->
-<div class="slide" id="slide64">
+<div class="slide" id="slide51">
     <h1>Oferta de empleo — HTML renderizado</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -991,7 +1015,7 @@ document.querySelectorAll("#categories li");</span></div>
 </div>
 
 <!-- Slide 65: Añadiendo al DOM -->
-<div class="slide" id="slide65">
+<div class="slide" id="slide52">
     <h1>Añadiendo al DOM</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -1021,7 +1045,7 @@ document.querySelectorAll("#categories li");</span></div>
 </div>
 
 <!-- Slide 66: Creando nodos -->
-<div class="slide" id="slide66">
+<div class="slide" id="slide53">
     <h1>Creando nodos</h1>
     <div class="code-block"><span class="js-modern">const duties = document.createElement('p');
 duties.textContent = 'Función: Programador web';</span></div>
@@ -1029,7 +1053,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 67: Métodos de inserción -->
-<div class="slide" id="slide67">
+<div class="slide" id="slide54">
     <h1>Métodos de inserción</h1>
     <div class="code-block"><span class="js-modern">.appendChild(&lt;elem&gt;)
 .prepend(&lt;elem&gt;)
@@ -1038,28 +1062,28 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 68: Before -->
-<div class="slide" id="slide68">
+<div class="slide" id="slide55">
     <h1><code>.before()</code> — Antes de</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('.offer').before(duties);</span></div>
     <p>Establece el nodo <strong>antes</strong> de <code>.offer</code></p>
 </div>
 
 <!-- Slide 69: After -->
-<div class="slide" id="slide69">
+<div class="slide" id="slide56">
     <h1><code>.after()</code> — Después de</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('.offer').after(duties);</span></div>
     <p>Establece el nodo <strong>después</strong> de <code>.offer</code></p>
 </div>
 
 <!-- Slide 70: Prepend -->
-<div class="slide" id="slide70">
+<div class="slide" id="slide57">
     <h1><code>.prepend()</code> — Al principio</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('.offer').prepend(duties);</span></div>
     <p>Establece el nodo <strong>lo más arriba</strong> dentro de <code>.offer</code></p>
 </div>
 
 <!-- Slide 71: Prepend y Append -->
-<div class="slide" id="slide71">
+<div class="slide" id="slide58">
     <h1>Prepend y Append</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -1083,14 +1107,14 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 72: Borrando del DOM -->
-<div class="slide" id="slide72">
+<div class="slide" id="slide59">
     <h1>Borrando del DOM — <code>.remove()</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelector('button').remove();</span></div>
     <p>Elimina el <code>&lt;button&gt;</code> del DOM</p>
 </div>
 
 <!-- Slide 73: HTML renderizado -->
-<div class="slide" id="slide73">
+<div class="slide" id="slide60">
     <h1>Oferta de empleo — Resultado</h1>
     <div class="code-block"><span class="tag">&lt;li</span> <span class="attr-name">class=</span><span class="attr-value">"offer"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;h2&gt;</span>Código Limpito<span class="tag">&lt;/h2&gt;</span>
@@ -1101,7 +1125,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 74: Añadiendo al final - métodos alternativos -->
-<div class="slide" id="slide74">
+<div class="slide" id="slide61">
     <h1>Métodos alternativos de inserción</h1>
     <div class="code-block"><span class="js-modern">// Usar los mismos métodos:
 .appendChild()
@@ -1113,7 +1137,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 <!-- ==================== SECCIÓN 5: ACTUANDO ANTE INTERACCIONES ==================== -->
 
 <!-- Slide 75: Título sección -->
-<div class="slide" id="slide75">
+<div class="slide" id="slide62">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Actuando ante las interacciones</h1>
@@ -1124,7 +1148,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 76: Funciones -->
-<div class="slide" id="slide76">
+<div class="slide" id="slide63">
     <h1>Pasando una función como callback</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -1138,7 +1162,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 77: Oferta de empleo renderizada -->
-<div class="slide" id="slide77">
+<div class="slide" id="slide64">
     <h1>Oferta de empleo — Con botón interactivo</h1>
     <div class="code-block"><span class="tag">&lt;li</span> <span class="attr-name">class=</span><span class="attr-value">"offer"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;h2&gt;</span>Código Limpito<span class="tag">&lt;/h2&gt;</span>
@@ -1148,7 +1172,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 78: Eventos click -->
-<div class="slide" id="slide78">
+<div class="slide" id="slide65">
     <h1>Manejo de eventos — <code>.addEventListener()</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelector('button')
   .addEventListener('click', () => {
@@ -1157,7 +1181,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 79: Evento con ready -->
-<div class="slide" id="slide79">
+<div class="slide" id="slide66">
     <h1>Combinando DOMContentLoaded y eventos</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelector('button')
@@ -1168,7 +1192,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 80: Ejemplo completo -->
-<div class="slide" id="slide80">
+<div class="slide" id="slide67">
     <h1>Ejemplo completo</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelector('button')
@@ -1182,7 +1206,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 81: Resultado interactivo -->
-<div class="slide" id="slide81">
+<div class="slide" id="slide68">
     <h1>Resultado — Detalle al hacer click</h1>
     <div class="code-block"><span class="tag">&lt;li</span> <span class="attr-name">class=</span><span class="attr-value">"offer"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;h2&gt;</span>Código Limpito<span class="tag">&lt;/h2&gt;</span>
@@ -1195,7 +1219,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 <!-- ==================== SECCIÓN 6: TRANSVERSAL Y FILTRANDO ==================== -->
 
 <!-- Slide 82: Título sección -->
-<div class="slide" id="slide82">
+<div class="slide" id="slide69">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Transversal y filtrando</h1>
@@ -1205,7 +1229,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 83: Múltiples ofertas -->
-<div class="slide" id="slide83">
+<div class="slide" id="slide70">
     <h1>¿Qué pasa si hay múltiples ofertas?</h1>
     <div class="row">
         <div class="col-md-6 mb-3">
@@ -1225,7 +1249,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 84: Problema con múltiples -->
-<div class="slide" id="slide84">
+<div class="slide" id="slide71">
     <h1>Problema: Todos los botones se eliminan</h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('button').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -1238,7 +1262,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 85: Introducción a this -->
-<div class="slide" id="slide85">
+<div class="slide" id="slide72">
     <h1>Introducción a <code>this</code></h1>
     <p>En caso de hacer click, el botón será <code>this</code>.</p>
     <div class="code-block"><span class="js-modern">this.remove();</span></div>
@@ -1246,7 +1270,7 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 86: Usando this -->
-<div class="slide" id="slide86">
+<div class="slide" id="slide73">
     <h1>Usando <code>this</code> — Solo eliminar el botón clickeado</h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('button').forEach(btn => {
   btn.addEventListener('click', function() {
@@ -1259,13 +1283,13 @@ duties.textContent = 'Función: Programador web';</span></div>
 </div>
 
 <!-- Slide 87: Resultado con this -->
-<div class="slide" id="slide87">
+<div class="slide" id="slide74">
     <h1>Resultado — Solo se elimina el botón clickeado</h1>
     <p>El botón que fue pulsado será eliminado, los demás permanecen.</p>
 </div>
 
 <!-- Slide 88: Transversal con this — after -->
-<div class="slide" id="slide88">
+<div class="slide" id="slide75">
     <h1>Transversal con <code>this</code> — <code>.after()</code></h1>
     <div class="code-block"><span class="js-modern">this.after(salary);
 this.remove();</span></div>
@@ -1273,7 +1297,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 89: after en contexto -->
-<div class="slide" id="slide89">
+<div class="slide" id="slide76">
     <h1><code>.after()</code> en contexto</h1>
     <div class="dom-tree"><span class="node">ul</span> <span class="attr">id="offers"</span>
 └─ <span class="node">li</span> <span class="attr">class="offer"</span>
@@ -1283,7 +1307,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 90: Problema de ubicación -->
-<div class="slide" id="slide90">
+<div class="slide" id="slide77">
     <h1>¿Qué pasa si se mueve el botón?</h1>
     <p>Si el <code>&lt;button&gt;</code> se mueve, el precio se mueve con él.</p>
     <p>¿Cómo mantener el precio como hijo del <code>&lt;li&gt;</code>?</p>
@@ -1291,14 +1315,14 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 91: closest -->
-<div class="slide" id="slide91">
+<div class="slide" id="slide78">
     <h1>Usando <code>.closest()</code></h1>
     <div class="code-block"><span class="js-modern">this.closest('.offer').appendChild(salary);</span></div>
     <div class="alert alert-warning"><strong>.closest()</strong> busca el ancestro más cercano que coincida con el selector.</div>
 </div>
 
 <!-- Slide 92: Capturador final -->
-<div class="slide" id="slide92">
+<div class="slide" id="slide79">
     <h1>Nuestro capturador final</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('button').forEach(btn => {
@@ -1313,7 +1337,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 93: Resultado final -->
-<div class="slide" id="slide93">
+<div class="slide" id="slide80">
     <h1>Resultado — El salario se añade correctamente</h1>
     <div class="dom-tree"><span class="node">ul</span> <span class="attr">id="offers"</span>
 └─ <span class="node">li</span> <span class="attr">class="offer"</span>
@@ -1322,7 +1346,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 94: Título sección -->
-<div class="slide" id="slide94">
+<div class="slide" id="slide81">
     <div class="card border-primary">
         <div class="card-body text-center">
             <h1 class="border-0">Transversal y filtrando</h1>
@@ -1332,13 +1356,13 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 95: Ofertas con salarios diferentes -->
-<div class="slide" id="slide95">
+<div class="slide" id="slide82">
     <h1>¿Cómo permitir salarios diferentes?</h1>
     <p>Vamos a usar atributos <code>data-</code> para guardar el salario de cada oferta.</p>
 </div>
 
 <!-- Slide 96: Atributos data -->
-<div class="slide" id="slide96">
+<div class="slide" id="slide83">
     <h1>Atributos <code>data-</code></h1>
     <div class="code-block"><span class="tag">&lt;li</span> <span class="attr-name">class=</span><span class="attr-value">"offer ondemand"</span> <span class="attr-name">data-salary=</span><span class="attr-value">"399.99"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;h3&gt;</span>Escuela Internacional...<span class="tag">&lt;/h3&gt;</span>
@@ -1353,7 +1377,7 @@ this.remove();</span></div>
 </div>
 
 <!-- Slide 97: Leyendo data-salary -->
-<div class="slide" id="slide97">
+<div class="slide" id="slide84">
     <h1>Leyendo desde <code>data-</code></h1>
     <div class="code-block"><span class="js-modern">const amount = this.closest('.offer').dataset.salary;
 const price = document.createElement('p');
@@ -1361,7 +1385,7 @@ price.textContent = `Salario: ${amount}€`;</span></div>
 </div>
 
 <!-- Slide 98: Cada oferta con su salario -->
-<div class="slide" id="slide98">
+<div class="slide" id="slide85">
     <h1>Cada oferta con su propio salario</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('button').forEach(btn => {
@@ -1377,7 +1401,7 @@ price.textContent = `Salario: ${amount}€`;</span></div>
 </div>
 
 <!-- Slide 99: Reutilizando objetos -->
-<div class="slide" id="slide99">
+<div class="slide" id="slide86">
     <h1>Reutilizando objetos</h1>
     <div class="code-block"><span class="js-modern">const offer = this.closest('.offer');
 const amount = offer.dataset.salary;
@@ -1385,7 +1409,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 100: Código optimizado -->
-<div class="slide" id="slide100">
+<div class="slide" id="slide87">
     <h1>Código optimizado — Reutilizando</h1>
     <div class="code-block"><span class="js-modern">document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('button').forEach(btn => {
@@ -1403,7 +1427,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 101: Resultado -->
-<div class="slide" id="slide101">
+<div class="slide" id="slide88">
     <h1>Resultado — Cada oferta tiene su propio salario</h1>
     <div class="dom-tree"><span class="node">ul</span> <span class="attr">id="offers"</span>
 ├─ <span class="node">li</span> <span class="attr">class="offer"</span> <span class="attr">data-salary="399.99"</span>
@@ -1415,7 +1439,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 102: Delegación de eventos -->
-<div class="slide" id="slide102">
+<div class="slide" id="slide89">
     <h1>Delegación de eventos</h1>
     <p>Si añadimos botones en cualquier lugar, sus eventos click serán gestionados.</p>
     <div class="code-block"><span class="js-modern">document.querySelector('.offer')
@@ -1427,13 +1451,13 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 103: Filtros -->
-<div class="slide" id="slide103">
+<div class="slide" id="slide90">
     <h1>Implementando filtros</h1>
     <p>A continuación implementaremos filtros para resaltar ofertas.</p>
 </div>
 
 <!-- Slide 104: HTML de filtros -->
-<div class="slide" id="slide104">
+<div class="slide" id="slide91">
     <h1>Filtrando HTML</h1>
     <div class="code-block"><span class="tag">&lt;div</span> <span class="attr-name">id=</span><span class="attr-value">"filters"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;button</span> <span class="attr-name">class=</span><span class="attr-value">"ondemand-filter"</span><span class="tag">&gt;</span>En demanda ahora<span class="tag">&lt;/button&gt;</span>
@@ -1443,7 +1467,7 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 105: Filtrando ofertas -->
-<div class="slide" id="slide105">
+<div class="slide" id="slide92">
     <h1>Filtrando ofertas ondemand</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('#filters').addEventListener('click', (e) => {
   if (e.target.classList.contains('ondemand-filter')) {
@@ -1454,14 +1478,14 @@ offer.appendChild(document.createElement('p')).textContent = `${amount}€`;</sp
 </div>
 
 <!-- Slide 106: filter vs querySelectorAll -->
-<div class="slide" id="slide106">
+<div class="slide" id="slide93">
     <h1><code>.filter()</code> vs <code>.querySelectorAll()</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('.offer.ondemand');</span></div>
     <div class="alert alert-warning"><strong>En CSS:</strong> <code>.offer.ondemand</code> selecciona elementos con ambas clases.</div>
 </div>
 
 <!-- Slide 107: addClass y removeClass -->
-<div class="slide" id="slide107">
+<div class="slide" id="slide94">
     <h1><code>.addClass()</code> y <code>.removeClass()</code></h1>
     <div class="code-block"><span class="js-modern">document.querySelectorAll('.offer.ondemand')
   .forEach(el => el.classList.add('highlighted'));
@@ -1470,7 +1494,7 @@ document.querySelectorAll('.offer.ondemand')
 </div>
 
 <!-- Slide 108: Filtro expiring -->
-<div class="slide" id="slide108">
+<div class="slide" id="slide95">
     <h1>Filtro para expiring</h1>
     <div class="code-block"><span class="js-modern">// Filtro ondemand
 document.querySelector('#filters').addEventListener('click', (e) => {
@@ -1488,13 +1512,13 @@ if (e.target.classList.contains('expiring-filter')) {
 </div>
 
 <!-- Slide 109: Problema de resaltado -->
-<div class="slide" id="slide109">
+<div class="slide" id="slide96">
     <h1>¿Cómo no resaltar todas las ofertas?</h1>
     <p>Necesitamos eliminar la clase <code>highlighted</code> antes de volver a asignarla.</p>
 </div>
 
 <!-- Slide 110: Solución: removeClass primero -->
-<div class="slide" id="slide110">
+<div class="slide" id="slide97">
     <h1>Solución: Eliminar antes de reasignar</h1>
     <div class="code-block"><span class="js-modern">document.querySelector('#filters').addEventListener('click', (e) => {
   if (e.target.classList.contains('ondemand-filter')) {
@@ -1509,7 +1533,7 @@ if (e.target.classList.contains('expiring-filter')) {
 </div>
 
 <!-- Slide 111: Resultado final -->
-<div class="slide" id="slide111">
+<div class="slide" id="slide98">
     <h1>Resultado — Solo se resalta la oferta seleccionada</h1>
     <p>Al hacer click en un filtro, se elimina el resaltado anterior y se aplica solo a las ofertas que cumplen la condición.</p>
     <div class="alert alert-primary">
@@ -1524,7 +1548,7 @@ if (e.target.classList.contains('expiring-filter')) {
 </div>
 
 <div class="slide-counter">
-    <span id="currentSlide">1</span> / <span id="totalSlides">111</span>
+    <span id="currentSlide">1</span> / <span id="totalSlides">98</span>
 </div>
 
 <div class="slide-number">UT03 - JavaScript Moderno</div>
